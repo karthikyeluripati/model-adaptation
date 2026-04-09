@@ -4,7 +4,7 @@
 *.pem
 
 # === Python ===
-__pycache__/
+__pycache__
 *.py[cod]
 *.pyo
 *.pyd
@@ -16,7 +16,7 @@ build/
 pip-wheel-metadata/
 
 # === Virtual environments ===
-venv/
+venv
 .venv/
 env/
 ENV/
