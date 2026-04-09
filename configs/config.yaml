@@ -1,0 +1,87 @@
+# =============================================================================
+# Model Adaptation System — Main Config
+# =============================================================================
+
+# --- Paths ---
+data:
+  raw_path: "data/raw/dataset.json"
+  train_path: "data/processed/train.json"
+  val_path: "data/processed/val.json"
+  distilled_path: "data/distilled/distilled_dataset.json"
+
+# --- Base / Student Model ---
+model:
+  name: "gpt2"                  # HuggingFace model id (student)
+  max_new_tokens: 128
+  temperature: 0.0              # greedy decode for eval
+  device: "cpu"                 # "cuda" if GPU available
+
+# --- Teacher Model (Claude API) ---
+teacher:
+  provider: "anthropic"
+  model_id: "claude-haiku-4-5-20251001"   # fast + cheap distillation teacher
+  max_tokens: 256
+  temperature: 0.2              # slight variation for richer distillation targets
+
+# --- SFT Training ---
+sft:
+  output_dir: "models/sft"
+  num_epochs: 3
+  batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  warmup_steps: 50
+  max_length: 256
+  save_steps: 100
+  logging_steps: 20
+  weight_decay: 0.01
+  fp16: false                   # set true if CUDA + fp16 capable GPU
+
+# --- LoRA / PEFT Config ---
+lora:
+  r: 8                          # rank
+  lora_alpha: 32
+  lora_dropout: 0.1
+  target_modules: ["c_attn"]    # GPT-2 attention projection
+  bias: "none"
+  task_type: "CAUSAL_LM"
+
+# --- Distillation Training ---
+distillation:
+  output_dir: "models/distilled"
+  num_epochs: 3
+  batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  warmup_steps: 50
+  max_length: 256
+  save_steps: 100
+  logging_steps: 20
+  weight_decay: 0.01
+  fp16: false
+  temperature: 4.0              # softmax temperature for soft-label distillation
+  alpha: 0.7                    # weight: alpha*distill_loss + (1-alpha)*ce_loss
+
+# --- Evaluation ---
+eval:
+  batch_size: 8
+  max_new_tokens: 128
+  metrics:
+    - "exact_match"
+    - "rouge"
+    - "semantic_similarity"
+    - "latency"
+
+# --- Experiment Tracking ---
+experiment:
+  results_dir: "experiments"
+  log_file: "experiments/results.json"
+
+# --- Hyperparameter Search (optional) ---
+hyperparameter_search:
+  enabled: false
+  trials: 10
+  search_space:
+    learning_rate: [1.0e-5, 5.0e-4]
+    lora_r: [4, 8, 16]
+    batch_size: [2, 4, 8]

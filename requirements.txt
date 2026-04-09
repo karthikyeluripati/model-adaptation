@@ -1,0 +1,27 @@
+# Core ML
+torch>=2.1.0
+transformers>=4.40.0
+peft>=0.10.0          # LoRA / PEFT adapters
+datasets>=2.19.0      # HuggingFace datasets (optional, used for future extensions)
+accelerate>=0.29.0    # Required by transformers trainer utilities
+
+# Anthropic Claude API (teacher model)
+anthropic>=0.28.0
+
+# Evaluation metrics
+rouge-score>=0.1.2
+scikit-learn>=1.4.0   # TF-IDF cosine similarity
+
+# Config
+pyyaml>=6.0
+
+# Web dashboard
+fastapi>=0.111.0
+uvicorn>=0.29.0
+jinja2>=3.1.3
+python-multipart>=0.0.9
+
+# Utilities
+tqdm>=4.66.0
+numpy>=1.26.0
+python-dotenv>=1.0.0

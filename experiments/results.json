@@ -1,0 +1,279 @@
+[
+  {
+    "run_id": "20260409T025118_935d1c",
+    "timestamp": "2026-04-09T02:51:18.005814+00:00",
+    "mode": "base_eval",
+    "model_label": "base",
+    "config_snapshot": {
+      "base_model": "gpt2",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "lora_r": 8,
+      "sft_lr": 0.0002,
+      "sft_epochs": 3,
+      "distill_lr": 0.0002,
+      "distill_epochs": 3
+    },
+    "metrics": {
+      "exact_match": 0.0,
+      "rouge1": 0.053853981101752366,
+      "rouge2": 0.016729322755929824,
+      "rougeL": 0.04849354632955288,
+      "semantic_similarity": 0.10693600487535523,
+      "latency_mean_s": 7.8826,
+      "latency_p50_s": 7.8117,
+      "latency_p95_s": 8.6235,
+      "num_examples": 39,
+      "model_label": "base",
+      "split": "val",
+      "dataset_path": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\data\\processed\\val.json",
+      "per_task": {
+        "extraction": {
+          "n": 39,
+          "exact_match": 0.0,
+          "rougeL": 0.0485,
+          "latency_mean_s": 7.8826
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20260409T030728_8d62ab",
+    "timestamp": "2026-04-09T03:07:28.176116+00:00",
+    "mode": "sft",
+    "model_label": "sft",
+    "config_snapshot": {
+      "base_model": "gpt2",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "lora_r": 8,
+      "sft_lr": 0.0002,
+      "sft_epochs": 3,
+      "distill_lr": 0.0002,
+      "distill_epochs": 3
+    },
+    "training_summary": {
+      "mode": "sft",
+      "model": "gpt2",
+      "lora_r": 8,
+      "epochs": 3,
+      "best_val_loss": 3.650629,
+      "train_examples": 152,
+      "val_examples": 39,
+      "training_time_s": 911.51,
+      "output_dir": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\models\\sft\\final"
+    },
+    "loss_curve": [
+      {
+        "epoch": 1,
+        "step": 9,
+        "val_loss": 3.779879
+      },
+      {
+        "epoch": 2,
+        "step": 18,
+        "val_loss": 3.737059
+      },
+      {
+        "epoch": 3,
+        "step": 20,
+        "train_loss": 4.260164,
+        "lr": 8e-05
+      },
+      {
+        "epoch": 3,
+        "step": 27,
+        "val_loss": 3.650629
+      }
+    ]
+  },
+  {
+    "run_id": "20260409T031249_f266e3",
+    "timestamp": "2026-04-09T03:12:49.312594+00:00",
+    "mode": "eval",
+    "model_label": "sft",
+    "config_snapshot": {
+      "base_model": "gpt2",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "lora_r": 8,
+      "sft_lr": 0.0002,
+      "sft_epochs": 3,
+      "distill_lr": 0.0002,
+      "distill_epochs": 3
+    },
+    "metrics": {
+      "exact_match": 0.0,
+      "rouge1": 0.053853981101752366,
+      "rouge2": 0.016729322755929824,
+      "rougeL": 0.04849354632955288,
+      "semantic_similarity": 0.10693600487535523,
+      "latency_mean_s": 8.1673,
+      "latency_p50_s": 8.085,
+      "latency_p95_s": 8.5646,
+      "num_examples": 39,
+      "model_label": "sft",
+      "split": "val",
+      "dataset_path": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\data\\processed\\val.json",
+      "per_task": {
+        "extraction": {
+          "n": 39,
+          "exact_match": 0.0,
+          "rougeL": 0.0485,
+          "latency_mean_s": 8.1673
+        }
+      }
+    },
+    "training_summary": {
+      "mode": "sft",
+      "model": "gpt2",
+      "lora_r": 8,
+      "epochs": 3,
+      "best_val_loss": 3.650629,
+      "train_examples": 152,
+      "val_examples": 39,
+      "training_time_s": 911.51,
+      "output_dir": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\models\\sft\\final"
+    },
+    "loss_curve": [
+      {
+        "epoch": 1,
+        "step": 9,
+        "val_loss": 3.779879
+      },
+      {
+        "epoch": 2,
+        "step": 18,
+        "val_loss": 3.737059
+      },
+      {
+        "epoch": 3,
+        "step": 20,
+        "train_loss": 4.260164,
+        "lr": 8e-05
+      },
+      {
+        "epoch": 3,
+        "step": 27,
+        "val_loss": 3.650629
+      }
+    ]
+  },
+  {
+    "run_id": "20260409T043324_24adc7",
+    "timestamp": "2026-04-09T04:33:24.553503+00:00",
+    "mode": "distillation",
+    "model_label": "distilled",
+    "config_snapshot": {
+      "base_model": "gpt2",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "lora_r": 8,
+      "sft_lr": 0.0002,
+      "sft_epochs": 3,
+      "distill_lr": 0.0002,
+      "distill_epochs": 3
+    },
+    "training_summary": {
+      "mode": "distillation",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "student_model": "gpt2",
+      "lora_r": 8,
+      "epochs": 3,
+      "best_val_loss": 3.69459,
+      "train_examples": 152,
+      "val_examples": 39,
+      "training_time_s": 849.54,
+      "output_dir": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\models\\distilled\\final"
+    },
+    "loss_curve": [
+      {
+        "epoch": 1,
+        "step": 9,
+        "val_loss": 3.783467
+      },
+      {
+        "epoch": 2,
+        "step": 18,
+        "val_loss": 3.755134
+      },
+      {
+        "epoch": 3,
+        "step": 20,
+        "train_loss": 2.332848
+      },
+      {
+        "epoch": 3,
+        "step": 27,
+        "val_loss": 3.69459
+      }
+    ]
+  },
+  {
+    "run_id": "20260409T043826_b1d2fd",
+    "timestamp": "2026-04-09T04:38:26.351050+00:00",
+    "mode": "eval",
+    "model_label": "distilled",
+    "config_snapshot": {
+      "base_model": "gpt2",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "lora_r": 8,
+      "sft_lr": 0.0002,
+      "sft_epochs": 3,
+      "distill_lr": 0.0002,
+      "distill_epochs": 3
+    },
+    "metrics": {
+      "exact_match": 0.0,
+      "rouge1": 0.053853981101752366,
+      "rouge2": 0.016729322755929824,
+      "rougeL": 0.04849354632955288,
+      "semantic_similarity": 0.10693600487535523,
+      "latency_mean_s": 7.6995,
+      "latency_p50_s": 7.6415,
+      "latency_p95_s": 8.1941,
+      "num_examples": 39,
+      "model_label": "distilled",
+      "split": "val",
+      "dataset_path": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\data\\processed\\val.json",
+      "per_task": {
+        "extraction": {
+          "n": 39,
+          "exact_match": 0.0,
+          "rougeL": 0.0485,
+          "latency_mean_s": 7.6995
+        }
+      }
+    },
+    "training_summary": {
+      "mode": "distillation",
+      "teacher_model": "claude-haiku-4-5-20251001",
+      "student_model": "gpt2",
+      "lora_r": 8,
+      "epochs": 3,
+      "best_val_loss": 3.69459,
+      "train_examples": 152,
+      "val_examples": 39,
+      "training_time_s": 849.54,
+      "output_dir": "C:\\Users\\karth\\OneDrive\\Desktop\\projects\\model-adaptation\\models\\distilled\\final"
+    },
+    "loss_curve": [
+      {
+        "epoch": 1,
+        "step": 9,
+        "val_loss": 3.783467
+      },
+      {
+        "epoch": 2,
+        "step": 18,
+        "val_loss": 3.755134
+      },
+      {
+        "epoch": 3,
+        "step": 20,
+        "train_loss": 2.332848
+      },
+      {
+        "epoch": 3,
+        "step": 27,
+        "val_loss": 3.69459
+      }
+    ]
+  }
+]

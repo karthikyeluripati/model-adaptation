@@ -1,0 +1,392 @@
+[
+  {
+    "id": "table_structured_023",
+    "input": "Passage: Layer | Parameters | Trainable (LoRA) | % Trainable\nEmbedding | 38.6M | 0 | 0%\nTransformer (12 layers) | 85.1M | 0.88M | 1.03%\nHead | 38.6M | 0 | 0%\nTotal | 162.3M | 0.88M | 0.54%\nQuestion: How many parameters are non-trainable?",
+    "output": "161.42M (162.3M - 0.88M)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "hard",
+    "passage": "Layer | Parameters | Trainable (LoRA) | % Trainable\nEmbedding | 38.6M | 0 | 0%\nTransformer (12 layers) | 85.1M | 0.88M | 1.03%\nHead | 38.6M | 0 | 0%\nTotal | 162.3M | 0.88M | 0.54%",
+    "question": "How many parameters are non-trainable?"
+  },
+  {
+    "id": "entity_016",
+    "input": "Passage: Defendant: GlobalPharma Inc. Plaintiff: State of California. Presiding Judge: Hon. Patricia Lee. Verdict: Liable.\nQuestion: Who is the presiding judge?",
+    "output": "Hon. Patricia Lee",
+    "task_type": "extraction",
+    "sub_category": "entity",
+    "difficulty": "medium",
+    "passage": "Defendant: GlobalPharma Inc. Plaintiff: State of California. Presiding Judge: Hon. Patricia Lee. Verdict: Liable.",
+    "question": "Who is the presiding judge?"
+  },
+  {
+    "id": "table_structured_014",
+    "input": "Passage: Year | Revenue | Costs | Net Profit\n2021 | $10M | $8M | $2M\n2022 | $13M | $10M | $3M\n2023 | $17M | $13M | $4M\nQuestion: What is the compound annual growth rate (CAGR) of net profit from 2021 to 2023?",
+    "output": "41.4% CAGR (from $2M to $4M over 2 years: (4/2)^0.5 - 1 = 41.4%)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "medium",
+    "passage": "Year | Revenue | Costs | Net Profit\n2021 | $10M | $8M | $2M\n2022 | $13M | $10M | $3M\n2023 | $17M | $13M | $4M",
+    "question": "What is the compound annual growth rate (CAGR) of net profit from 2021 to 2023?"
+  },
+  {
+    "id": "simple_field_039",
+    "input": "Passage: Incident Report IR-2024-0033. Date: 2024-10-08. Location: Warehouse B. Severity: Minor. Injuries: None. Root Cause: Forklift operator error.\nQuestion: What was the root cause of the incident?",
+    "output": "Forklift operator error",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "hard",
+    "passage": "Incident Report IR-2024-0033. Date: 2024-10-08. Location: Warehouse B. Severity: Minor. Injuries: None. Root Cause: Forklift operator error.",
+    "question": "What was the root cause of the incident?"
+  },
+  {
+    "id": "table_structured_001",
+    "input": "Passage: Employee | Dept | Salary | Tenure\nAlice | Eng | $95,000 | 4 yrs\nBob | Mkt | $72,000 | 2 yrs\nCarol | Eng | $110,000 | 7 yrs\nDave | HR | $68,000 | 1 yr\nQuestion: What is the average Engineering department salary?",
+    "output": "$102,500 (($95,000 + $110,000) / 2)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "easy",
+    "passage": "Employee | Dept | Salary | Tenure\nAlice | Eng | $95,000 | 4 yrs\nBob | Mkt | $72,000 | 2 yrs\nCarol | Eng | $110,000 | 7 yrs\nDave | HR | $68,000 | 1 yr",
+    "question": "What is the average Engineering department salary?"
+  },
+  {
+    "id": "entity_017",
+    "input": "Passage: Infrastructure funded by World Bank ($200M), Asian Development Bank ($150M), and bilateral aid from Japan ($80M).\nQuestion: Which organization provided the largest funding?",
+    "output": "World Bank",
+    "task_type": "extraction",
+    "sub_category": "entity",
+    "difficulty": "medium",
+    "passage": "Infrastructure funded by World Bank ($200M), Asian Development Bank ($150M), and bilateral aid from Japan ($80M).",
+    "question": "Which organization provided the largest funding?"
+  },
+  {
+    "id": "table_structured_018",
+    "input": "Passage: Portfolio | Allocation | Return | Contribution\nUS Equities | 40% | 12% | 4.8%\nEmerging Markets | 20% | -3% | -0.6%\nBonds | 30% | 5% | 1.5%\nCash | 10% | 2% | 0.2%\nQuestion: What is the total portfolio return?",
+    "output": "5.9% (4.8% - 0.6% + 1.5% + 0.2%)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "medium",
+    "passage": "Portfolio | Allocation | Return | Contribution\nUS Equities | 40% | 12% | 4.8%\nEmerging Markets | 20% | -3% | -0.6%\nBonds | 30% | 5% | 1.5%\nCash | 10% | 2% | 0.2%",
+    "question": "What is the total portfolio return?"
+  },
+  {
+    "id": "numerical_000",
+    "input": "Passage: Q3 Revenue: $4.2M. Q3 Expenses: $3.1M. Q2 Revenue: $3.8M. Q2 Expenses: $2.9M.\nQuestion: What was the Q3 operating profit?",
+    "output": "$1.1M",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "easy",
+    "passage": "Q3 Revenue: $4.2M. Q3 Expenses: $3.1M. Q2 Revenue: $3.8M. Q2 Expenses: $2.9M.",
+    "question": "What was the Q3 operating profit?"
+  },
+  {
+    "id": "simple_field_001",
+    "input": "Passage: Order #78432 placed on 2024-07-15. Estimated delivery: 2024-07-22. Total: $134.99.\nQuestion: What is the order number?",
+    "output": "78432",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "easy",
+    "passage": "Order #78432 placed on 2024-07-15. Estimated delivery: 2024-07-22. Total: $134.99.",
+    "question": "What is the order number?"
+  },
+  {
+    "id": "entity_001",
+    "input": "Passage: The summit was attended by delegates from Germany, Brazil, South Korea, and Nigeria. The host country was Switzerland.\nQuestion: Which country hosted the summit?",
+    "output": "Switzerland",
+    "task_type": "extraction",
+    "sub_category": "entity",
+    "difficulty": "easy",
+    "passage": "The summit was attended by delegates from Germany, Brazil, South Korea, and Nigeria. The host country was Switzerland.",
+    "question": "Which country hosted the summit?"
+  },
+  {
+    "id": "multi_hop_020",
+    "input": "Passage: Experiment: control group (n=50) mean score 72, SD=8. Treatment group (n=50) mean score 79, SD=9. Improvement threshold for significance: > 5 points mean difference.\nQuestion: Does the treatment show a significant improvement by this criterion?",
+    "output": "Yes (79 - 72 = 7 points > 5 point threshold)",
+    "task_type": "extraction",
+    "sub_category": "multi_hop",
+    "difficulty": "hard",
+    "passage": "Experiment: control group (n=50) mean score 72, SD=8. Treatment group (n=50) mean score 79, SD=9. Improvement threshold for significance: > 5 points mean difference.",
+    "question": "Does the treatment show a significant improvement by this criterion?"
+  },
+  {
+    "id": "conditional_014",
+    "input": "Passage: Auto-escalate support ticket if unresolved after 2 hours (priority: high) or 8 hours (priority: medium). Ticket created 09:00, priority: medium, current time: 18:30.\nQuestion: Has the ticket been auto-escalated?",
+    "output": "Yes (9.5 hours since creation, exceeds 8-hour medium priority threshold)",
+    "task_type": "extraction",
+    "sub_category": "conditional",
+    "difficulty": "medium",
+    "passage": "Auto-escalate support ticket if unresolved after 2 hours (priority: high) or 8 hours (priority: medium). Ticket created 09:00, priority: medium, current time: 18:30.",
+    "question": "Has the ticket been auto-escalated?"
+  },
+  {
+    "id": "numerical_016",
+    "input": "Passage: Headcount: 320 FTEs. Attrition rate: 15% annually. New hires this year: 62.\nQuestion: How many employees left this year?",
+    "output": "48 employees",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "medium",
+    "passage": "Headcount: 320 FTEs. Attrition rate: 15% annually. New hires this year: 62.",
+    "question": "How many employees left this year?"
+  },
+  {
+    "id": "conditional_007",
+    "input": "Passage: Bonus structure: 10% if KPIs are 100% met, 5% if 80-99% met, 0% below 80%. Employee KPI achievement: 87%.\nQuestion: What bonus does the employee receive on a $60,000 salary?",
+    "output": "$3,000 (5% of $60,000)",
+    "task_type": "extraction",
+    "sub_category": "conditional",
+    "difficulty": "easy",
+    "passage": "Bonus structure: 10% if KPIs are 100% met, 5% if 80-99% met, 0% below 80%. Employee KPI achievement: 87%.",
+    "question": "What bonus does the employee receive on a $60,000 salary?"
+  },
+  {
+    "id": "table_structured_021",
+    "input": "Passage: Channel | Impressions | Clicks | CTR | Conversions\nEmail | 50,000 | 2,500 | 5.0% | 125\nSocial | 200,000 | 6,000 | 3.0% | 180\nSearch | 80,000 | 8,000 | 10.0% | 320\nDisplay | 500,000 | 3,500 | 0.7% | 35\nQuestion: Which channel has the highest conversion rate (conversions / clicks)?",
+    "output": "Search (320/8000 = 4.0%)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "hard",
+    "passage": "Channel | Impressions | Clicks | CTR | Conversions\nEmail | 50,000 | 2,500 | 5.0% | 125\nSocial | 200,000 | 6,000 | 3.0% | 180\nSearch | 80,000 | 8,000 | 10.0% | 320\nDisplay | 500,000 | 3,500 | 0.7% | 35",
+    "question": "Which channel has the highest conversion rate (conversions / clicks)?"
+  },
+  {
+    "id": "table_structured_006",
+    "input": "Passage: Test Case | Expected | Actual | Pass/Fail\nTC-001 | 200 OK | 200 OK | Pass\nTC-002 | 404 | 500 | Fail\nTC-003 | JSON body | JSON body | Pass\nTC-004 | < 500ms | 620ms | Fail\nQuestion: How many test cases failed?",
+    "output": "2 (TC-002 and TC-004)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "easy",
+    "passage": "Test Case | Expected | Actual | Pass/Fail\nTC-001 | 200 OK | 200 OK | Pass\nTC-002 | 404 | 500 | Fail\nTC-003 | JSON body | JSON body | Pass\nTC-004 | < 500ms | 620ms | Fail",
+    "question": "How many test cases failed?"
+  },
+  {
+    "id": "numerical_010",
+    "input": "Passage: Data transfer: 480 GB transferred in 6 hours.\nQuestion: What was the average transfer rate in GB/hour?",
+    "output": "80 GB/hour",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "medium",
+    "passage": "Data transfer: 480 GB transferred in 6 hours.",
+    "question": "What was the average transfer rate in GB/hour?"
+  },
+  {
+    "id": "multi_hop_013",
+    "input": "Passage: Pipeline stage durations: Ingestion 2h, Transform 1.5h, Load 0.5h. Pipeline runs at 23:00. Data must be ready by 04:00.\nQuestion: Does the pipeline finish on time?",
+    "output": "Yes (total 4 hours, finishes at 03:00, before 04:00 deadline)",
+    "task_type": "extraction",
+    "sub_category": "multi_hop",
+    "difficulty": "medium",
+    "passage": "Pipeline stage durations: Ingestion 2h, Transform 1.5h, Load 0.5h. Pipeline runs at 23:00. Data must be ready by 04:00.",
+    "question": "Does the pipeline finish on time?"
+  },
+  {
+    "id": "table_structured_028",
+    "input": "Passage: Issue Tracker | Open | In Progress | Resolved | Closed\nCritical | 3 | 2 | 8 | 12\nHigh | 12 | 8 | 45 | 67\nMedium | 34 | 19 | 120 | 200\nLow | 87 | 22 | 340 | 500\nQuestion: What percentage of all critical issues are still unresolved (open + in progress)?",
+    "output": "20% (3+2=5 unresolved out of 3+2+8+12=25 total: 5/25=20%)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "hard",
+    "passage": "Issue Tracker | Open | In Progress | Resolved | Closed\nCritical | 3 | 2 | 8 | 12\nHigh | 12 | 8 | 45 | 67\nMedium | 34 | 19 | 120 | 200\nLow | 87 | 22 | 340 | 500",
+    "question": "What percentage of all critical issues are still unresolved (open + in progress)?"
+  },
+  {
+    "id": "multi_hop_024",
+    "input": "Passage: 3 servers each with 4 CPUs, 16GB RAM. One server is taken offline for maintenance. Application requires minimum 8 CPUs and 24GB RAM.\nQuestion: Can the application run during maintenance?",
+    "output": "Yes (2 servers = 8 CPUs and 32 GB RAM, meets minimums)",
+    "task_type": "extraction",
+    "sub_category": "multi_hop",
+    "difficulty": "hard",
+    "passage": "3 servers each with 4 CPUs, 16GB RAM. One server is taken offline for maintenance. Application requires minimum 8 CPUs and 24GB RAM.",
+    "question": "Can the application run during maintenance?"
+  },
+  {
+    "id": "conditional_029",
+    "input": "Passage: Auto-renew subscription unless cancelled 7+ days before renewal. Renewal date: Dec 1. Cancellation request: Nov 26.\nQuestion: Will the subscription auto-renew?",
+    "output": "Yes (cancellation on Nov 26 is only 5 days before renewal, less than 7 days required)",
+    "task_type": "extraction",
+    "sub_category": "conditional",
+    "difficulty": "hard",
+    "passage": "Auto-renew subscription unless cancelled 7+ days before renewal. Renewal date: Dec 1. Cancellation request: Nov 26.",
+    "question": "Will the subscription auto-renew?"
+  },
+  {
+    "id": "numerical_019",
+    "input": "Passage: Training dataset: 10,000 samples. 80% train, 10% validation, 10% test.\nQuestion: How many samples are in the test set?",
+    "output": "1,000 samples",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "medium",
+    "passage": "Training dataset: 10,000 samples. 80% train, 10% validation, 10% test.",
+    "question": "How many samples are in the test set?"
+  },
+  {
+    "id": "numerical_015",
+    "input": "Passage: Sprint velocity: 42 story points. Sprint 14 completed 38. Sprint 15 completed 45.\nQuestion: What is the average velocity over sprints 14 and 15?",
+    "output": "41.5 story points",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "medium",
+    "passage": "Sprint velocity: 42 story points. Sprint 14 completed 38. Sprint 15 completed 45.",
+    "question": "What is the average velocity over sprints 14 and 15?"
+  },
+  {
+    "id": "simple_field_023",
+    "input": "Passage: Student ID: STU-20241234. Program: MSc Computer Science. Year: 2. GPA: 3.87. Advisor: Prof. Kumar.\nQuestion: What is the student's GPA?",
+    "output": "3.87",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "medium",
+    "passage": "Student ID: STU-20241234. Program: MSc Computer Science. Year: 2. GPA: 3.87. Advisor: Prof. Kumar.",
+    "question": "What is the student's GPA?"
+  },
+  {
+    "id": "simple_field_007",
+    "input": "Passage: Subscription Plan: Professional. Billing Cycle: Annual. Next Renewal: 2025-02-28. Seats: 5.\nQuestion: How many seats are included in the subscription?",
+    "output": "5",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "easy",
+    "passage": "Subscription Plan: Professional. Billing Cycle: Annual. Next Renewal: 2025-02-28. Seats: 5.",
+    "question": "How many seats are included in the subscription?"
+  },
+  {
+    "id": "simple_field_008",
+    "input": "Passage: Loan Agreement: Principal $25,000. Interest Rate: 6.5% per annum. Term: 36 months. Lender: Sunrise Bank.\nQuestion: What is the interest rate?",
+    "output": "6.5% per annum",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "easy",
+    "passage": "Loan Agreement: Principal $25,000. Interest Rate: 6.5% per annum. Term: 36 months. Lender: Sunrise Bank.",
+    "question": "What is the interest rate?"
+  },
+  {
+    "id": "conditional_008",
+    "input": "Passage: Package qualifies for free shipping if order > $75 OR loyalty member. Order value: $68. Customer: not a loyalty member.\nQuestion: Does the order qualify for free shipping?",
+    "output": "No (order below $75 and not a loyalty member)",
+    "task_type": "extraction",
+    "sub_category": "conditional",
+    "difficulty": "easy",
+    "passage": "Package qualifies for free shipping if order > $75 OR loyalty member. Order value: $68. Customer: not a loyalty member.",
+    "question": "Does the order qualify for free shipping?"
+  },
+  {
+    "id": "multi_hop_021",
+    "input": "Passage: Cloud cost: $0.08/GB storage, $0.01/1000 requests. Monthly: 2TB stored, 5M requests.\nQuestion: What is the monthly cloud cost?",
+    "output": "$213.60 (storage: 2048 x $0.08 = $163.84 + requests: 5000 x $0.01 = $50 \u2014 wait: 2TB = 2048 GB x $0.08 = $163.84; 5M/1000 = 5000 x $0.01 = $50; total = $213.84)",
+    "task_type": "extraction",
+    "sub_category": "multi_hop",
+    "difficulty": "hard",
+    "passage": "Cloud cost: $0.08/GB storage, $0.01/1000 requests. Monthly: 2TB stored, 5M requests.",
+    "question": "What is the monthly cloud cost?"
+  },
+  {
+    "id": "simple_field_022",
+    "input": "Passage: Drug: Metformin HCl. Dosage: 500mg. Frequency: Twice daily. Route: Oral. Prescriber: Dr. Wong.\nQuestion: How often should the drug be taken?",
+    "output": "Twice daily",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "medium",
+    "passage": "Drug: Metformin HCl. Dosage: 500mg. Frequency: Twice daily. Route: Oral. Prescriber: Dr. Wong.",
+    "question": "How often should the drug be taken?"
+  },
+  {
+    "id": "multi_hop_009",
+    "input": "Passage: Sensor A: fires if temperature > 80\u00b0C. Sensor B: fires if pressure > 200 PSI. Current: temp 85\u00b0C, pressure 190 PSI. Action: shut down if both sensors fire.\nQuestion: Is shutdown triggered?",
+    "output": "No (only Sensor A fires \u2014 temp 85\u00b0C > 80\u00b0C, but pressure 190 PSI < 200 PSI so Sensor B does not fire)",
+    "task_type": "extraction",
+    "sub_category": "multi_hop",
+    "difficulty": "easy",
+    "passage": "Sensor A: fires if temperature > 80\u00b0C. Sensor B: fires if pressure > 200 PSI. Current: temp 85\u00b0C, pressure 190 PSI. Action: shut down if both sensors fire.",
+    "question": "Is shutdown triggered?"
+  },
+  {
+    "id": "table_structured_013",
+    "input": "Passage: Vendor | Score: Quality | Score: Price | Score: Support | Weighted Total\nVendor A | 8 | 6 | 9 | ?\nVendor B | 7 | 9 | 7 | ?\nWeights: Quality=40%, Price=35%, Support=25%\nQuestion: Which vendor has the higher weighted total?",
+    "output": "Vendor A: 7.45 vs Vendor B: 7.55 \u2014 Vendor B wins (8x0.4+6x0.35+9x0.25=3.2+2.1+2.25=7.55 for B; 7x0.4+9x0.35+7x0.25=2.8+3.15+1.75=7.7 for A \u2014 Vendor A wins)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "medium",
+    "passage": "Vendor | Score: Quality | Score: Price | Score: Support | Weighted Total\nVendor A | 8 | 6 | 9 | ?\nVendor B | 7 | 9 | 7 | ?\nWeights: Quality=40%, Price=35%, Support=25%",
+    "question": "Which vendor has the higher weighted total?"
+  },
+  {
+    "id": "simple_field_026",
+    "input": "Passage: Lab Result: Patient ID P-00291. Test: HbA1c. Result: 7.2%. Reference Range: <5.7% (normal), 5.7-6.4% (prediabetes). Date: 2024-06-05.\nQuestion: What was the HbA1c test result?",
+    "output": "7.2%",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "hard",
+    "passage": "Lab Result: Patient ID P-00291. Test: HbA1c. Result: 7.2%. Reference Range: <5.7% (normal), 5.7-6.4% (prediabetes). Date: 2024-06-05.",
+    "question": "What was the HbA1c test result?"
+  },
+  {
+    "id": "simple_field_035",
+    "input": "Passage: Support Ticket #TKT-88821. Priority: High. Opened: 2024-09-03 09:14. Assigned To: Tom Bradley. SLA: 4 hours.\nQuestion: What is the SLA for this ticket?",
+    "output": "4 hours",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "hard",
+    "passage": "Support Ticket #TKT-88821. Priority: High. Opened: 2024-09-03 09:14. Assigned To: Tom Bradley. SLA: 4 hours.",
+    "question": "What is the SLA for this ticket?"
+  },
+  {
+    "id": "numerical_017",
+    "input": "Passage: Drug A: efficacy 72%, side effects in 18% of patients. Drug B: efficacy 68%, side effects in 9%.\nQuestion: What is the efficacy difference between Drug A and Drug B?",
+    "output": "4 percentage points",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "medium",
+    "passage": "Drug A: efficacy 72%, side effects in 18% of patients. Drug B: efficacy 68%, side effects in 9%.",
+    "question": "What is the efficacy difference between Drug A and Drug B?"
+  },
+  {
+    "id": "numerical_022",
+    "input": "Passage: Pipeline: 120 leads. Conversion to demo: 35%. Demo to proposal: 60%. Proposal to close: 25%.\nQuestion: How many leads are expected to close?",
+    "output": "6.3 (approximately 6)",
+    "task_type": "extraction",
+    "sub_category": "numerical",
+    "difficulty": "hard",
+    "passage": "Pipeline: 120 leads. Conversion to demo: 35%. Demo to proposal: 60%. Proposal to close: 25%.",
+    "question": "How many leads are expected to close?"
+  },
+  {
+    "id": "entity_000",
+    "input": "Passage: The merger was announced by CEO Marcus Webb of Helix Dynamics and CFO Priya Nair of CoreTech Solutions on March 15.\nQuestion: Who is the CFO of CoreTech Solutions?",
+    "output": "Priya Nair",
+    "task_type": "extraction",
+    "sub_category": "entity",
+    "difficulty": "easy",
+    "passage": "The merger was announced by CEO Marcus Webb of Helix Dynamics and CFO Priya Nair of CoreTech Solutions on March 15.",
+    "question": "Who is the CFO of CoreTech Solutions?"
+  },
+  {
+    "id": "simple_field_006",
+    "input": "Passage: Flight AA2047 departs JFK at 08:15 and arrives LAX at 11:42. Gate: B22. Seat: 14C.\nQuestion: What gate does the flight depart from?",
+    "output": "B22",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "easy",
+    "passage": "Flight AA2047 departs JFK at 08:15 and arrives LAX at 11:42. Gate: B22. Seat: 14C.",
+    "question": "What gate does the flight depart from?"
+  },
+  {
+    "id": "simple_field_028",
+    "input": "Passage: Amendment No. 3 to Contract #2022-778. Effective Date: April 1, 2024. Change: Extended duration by 12 months. New End Date: March 31, 2026.\nQuestion: By how many months was the contract extended?",
+    "output": "12 months",
+    "task_type": "extraction",
+    "sub_category": "simple_field",
+    "difficulty": "hard",
+    "passage": "Amendment No. 3 to Contract #2022-778. Effective Date: April 1, 2024. Change: Extended duration by 12 months. New End Date: March 31, 2026.",
+    "question": "By how many months was the contract extended?"
+  },
+  {
+    "id": "table_structured_003",
+    "input": "Passage: | Candidate | Interview 1 | Interview 2 | Technical | Total |\n| Amy | 8 | 7 | 9 | 24 |\n| Ben | 9 | 8 | 7 | 24 |\n| Cara | 7 | 9 | 8 | 24 |\nQuestion: Who scored highest on the technical round?",
+    "output": "Amy (score 9)",
+    "task_type": "extraction",
+    "sub_category": "table_structured",
+    "difficulty": "easy",
+    "passage": "| Candidate | Interview 1 | Interview 2 | Technical | Total |\n| Amy | 8 | 7 | 9 | 24 |\n| Ben | 9 | 8 | 7 | 24 |\n| Cara | 7 | 9 | 8 | 24 |",
+    "question": "Who scored highest on the technical round?"
+  }
+]
